@@ -7,17 +7,17 @@
     {
       "name": "📡咪咕直播",
       "type": 0,
-      "url": "http://139.224.44.53:1234"
+      "url": "http://8.136.45.254:3000/"
     },
     {
       "name": "📡咪咕直播2",
       "type": 0,
-      "url": "http://www.ikerobot.com:1234"
+      "url": "http://59.110.42.158:3000/"
     },
     {
       "name": "📡咪咕直播3",
       "type": 0,
-      "url": "http://www.kkkzt.top:5678"
+      "url": "http://8.136.45.254:3000/"
     },
     {
       "name": "📡央央视频",
@@ -522,28 +522,6 @@
       "api": "csp_Jhdj",
       "searchable": 1,
       "changeable": 0
-    },
-    {
-      "key": "mifun",
-      "name": "🐸mifun｜[APP]",
-      "type": 3,
-      "searchable": 1,
-      "changeable": 1,
-      "api": "csp_AppGet",
-      "ext": {
-        "host": "https://miget-1313189639.cos.ap-guangzhou.myqcloud.com/mifun.txt",
-        "datakey": "GETMIFUNGEIMIFUN"
-      }
-    },
-    {
-      "key": "王子4K",
-      "name": "🙆王子┃[APP]",
-      "type": 3,
-      "api": "csp_AppGet",
-      "ext": {
-        "host": "https://app.95112475.xyz",
-        "datakey": "5a9w6x58dsq6z3a6"
-      }
     },
     {
       "key": "旺旺影视",
