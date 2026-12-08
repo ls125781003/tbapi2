@@ -3,7 +3,7 @@
     "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
     "logo": "http://127.0.0.1:9978/file/TVBox/logo.png",
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
-    "sites": [
+    "sites":[
         {
             "key": "兔小贝",
             "name": "兔小贝 • 首页",
@@ -22,19 +22,6 @@
             "name": "贝乐虎 • 儿童",
             "type": 3,
             "api": "csp_BeiLeHu",
-            "searchable": 1,
-            "quickSearch": 0,
-            "changeable": 0,
-            "style": {
-                "type": "rect",
-                "ratio": 1.618
-            }
-        },
-        {
-            "key": "童趣",
-            "name": "童趣 • 儿童",
-            "type": 3,
-            "api": "csp_TongQu",
             "searchable": 1,
             "quickSearch": 0,
             "changeable": 0,
@@ -370,14 +357,14 @@
             "hide": 1
         }
     ],
-    "lives": [
+    "lives":[
         {}
     ],
-    "doh": [
+    "doh":[
         {
             "name": "Google",
             "url": "https://dns.google/dns-query",
-            "ips": [
+            "ips":[
                 "8.8.4.4",
                 "8.8.8.8"
             ]
@@ -385,7 +372,7 @@
         {
             "name": "Cloudflare",
             "url": "https://cloudflare-dns.com/dns-query",
-            "ips": [
+            "ips":[
                 "1.1.1.1",
                 "1.0.0.1",
                 "2606:4700:4700::1111",
@@ -395,7 +382,7 @@
         {
             "name": "AdGuard",
             "url": "https://dns.adguard.com/dns-query",
-            "ips": [
+            "ips":[
                 "94.140.14.140",
                 "94.140.14.141"
             ]
@@ -403,7 +390,7 @@
         {
             "name": "DNSWatch",
             "url": "https://resolver2.dns.watch/dns-query",
-            "ips": [
+            "ips":[
                 "84.200.69.80",
                 "84.200.70.40"
             ]
@@ -411,7 +398,7 @@
         {
             "name": "Quad9",
             "url": "https://dns.quad9.net/dns-quer",
-            "ips": [
+            "ips":[
                 "9.9.9.9",
                 "149.112.112.112"
             ]

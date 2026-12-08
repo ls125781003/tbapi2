@@ -3,19 +3,7 @@
     "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
     "logo": "http://127.0.0.1:9978/file/TVBox/logo.png",
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
-    "sites":[{
-            "key": "咖啡Get",
-            "name": "茉莉 • APP",
-            "type": 3,
-            "api": "csp_AppGet",
-            "searchable": 1,
-            "changeable": 1,
-            "ext": {
-                "url": "http://mtyy.wwaqy.com",
-                "dataKey": "d3799pudaccmtyyo",
-                "dataIv": "d3799pudaccmtyyo"
-            }
-        },
+    "sites":[
         {
             "key": "豆瓣",
             "name": "豆瓣 • 首页",
