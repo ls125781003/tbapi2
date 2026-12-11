@@ -582,6 +582,13 @@
       }
     },
     {
+      "key": "appfox",
+      "name": "快映|软件",
+      "type": 3,
+      "api": "csp_HBAppFoxCAT",
+      "ext": "https://www.pjb777.top/ky4kbgq7b273.json"
+    },
+    {
       "key": "appv7dsx",
       "name": "大师|软件",
       "type": 3,
@@ -1263,12 +1270,6 @@
       "name": "兔小贝|儿歌",
       "type": 3,
       "api": "csp_HBTuXiaoBeiCAT"
-    },
-    {
-      "key": "tongqu",
-      "name": "童趣|儿歌",
-      "type": 3,
-      "api": "csp_HBTongQuCAT"
     },
     {
       "key": "HB36DJ",
