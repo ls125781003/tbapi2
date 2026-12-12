@@ -667,6 +667,18 @@
       "ext": "{\"name\":\"金牌\",\"host\":\"https://y2s52n7.com,https://www.sunnafh.com,https://m.sunnafh.com\"}"
     },
     {
+      "key": "gulu",
+      "name": "咕噜|软件",
+      "type": 3,
+      "api": "csp_HBGuLuCAT"
+    },
+    {
+      "key": "huangya",
+      "name": "黄鸭|软件",
+      "type": 3,
+      "api": "csp_HBHuangYaCAT"
+    },
+    {
       "key": "xiqudd",
       "name": "戏曲多多|戏曲",
       "type": 3,
@@ -973,6 +985,13 @@
       "type": 3,
       "api": "csp_HBcms10CAT",
       "ext": "https://cj.rycjapi.com/api.php/provide/vod/"
+    },
+    {
+      "key": "zhinan",
+      "name": "指南|网站",
+      "type": 3,
+      "api": "csp_HBZhiNanCAT",
+      "ext": "https://4kzn.cc"
     },
     {
       "key": "xifan",

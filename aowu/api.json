@@ -661,6 +661,15 @@
       "changeable": 1
     },
     {
+      "name": "🎉┃影视┃哔哩",
+      "key": "BiliYs",
+      "type": 3,
+      "api": "csp_BiliYsAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "name": "🎉┃合集┃哔哩",
       "key": "BiliHeji",
       "type": 3,
