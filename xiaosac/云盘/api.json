@@ -491,6 +491,16 @@
             "timeout": 60
         },
         {
+            "key": "鬼鬼",
+            "name": "鬼鬼 • 搜索",
+            "type": 3,
+            "api": "csp_GuiGui",
+            "searchable": 1,
+            "quickSearch": 0,
+            "filterable": 0,
+            "timeout": 60
+        },
+        {
             "key": "版本信息",
             "name": "版本 • 信息",
             "type": 3,
