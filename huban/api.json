@@ -673,6 +673,13 @@
       "api": "csp_HBGuLuCAT"
     },
     {
+      "key": "wencai",
+      "name": "文才|软件",
+      "type": 3,
+      "api": "csp_HBXinShiXunCAT",
+      "ext": "{\"name\":\"文才\",\"host\":\"https://www.sizhengxt.com\"}"
+    },
+    {
       "key": "huangya",
       "name": "黄鸭|软件",
       "type": 3,
@@ -987,11 +994,24 @@
       "ext": "https://cj.rycjapi.com/api.php/provide/vod/"
     },
     {
+      "key": "modu",
+      "name": "魔都|网站",
+      "type": 3,
+      "api": "csp_HBcms10CAT",
+      "ext": "https://www.mdzyapi.com/api.php/provide/vod/"
+    },
+    {
       "key": "zhinan",
       "name": "指南|网站",
       "type": 3,
       "api": "csp_HBZhiNanCAT",
       "ext": "https://4kzn.cc"
+    },
+    {
+      "key": "ikanbot",
+      "name": "爱看|网站",
+      "type": 3,
+      "api": "csp_HBIkanBotCAT"
     },
     {
       "key": "xifan",
