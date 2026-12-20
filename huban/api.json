@@ -686,6 +686,15 @@
       "api": "csp_HBHuangYaCAT"
     },
     {
+      "key": "jumi",
+      "name": "剧迷|软件",
+      "type": 3,
+      "api": "csp_HBJumiTvCAT",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "xiqudd",
       "name": "戏曲多多|戏曲",
       "type": 3,
