@@ -739,6 +739,12 @@
       "api": "csp_HBQingtingFMCAT"
     },
     {
+      "key": "yunting",
+      "name": "云听|听书",
+      "type": 3,
+      "api": "csp_HBBookYunTingCAT"
+    },
+    {
       "key": "sikv",
       "name": "四K|网站",
       "type": 3,
