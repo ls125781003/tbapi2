@@ -695,6 +695,18 @@
       "filterable": 1
     },
     {
+      "key": "shandian",
+      "name": "闪电|软件",
+      "type": 3,
+      "api": "csp_HBYueYueCAT"
+    },
+    {
+      "key": "tiane",
+      "name": "天鹅|软件",
+      "type": 3,
+      "api": "csp_HBAppTeCAT"
+    },
+    {
       "key": "xiqudd",
       "name": "戏曲多多|戏曲",
       "type": 3,
@@ -1027,6 +1039,12 @@
       "name": "爱看|网站",
       "type": 3,
       "api": "csp_HBIkanBotCAT"
+    },
+    {
+      "key": "xingchen",
+      "name": "星辰|网站",
+      "type": 3,
+      "api": "csp_HBXingChenCAT"
     },
     {
       "key": "xifan",
