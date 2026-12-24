@@ -707,6 +707,12 @@
       "api": "csp_HBAppTeCAT"
     },
     {
+      "key": "xingmeng",
+      "name": "星梦|软件",
+      "type": 3,
+      "api": "csp_HBAppGetCAT"
+    },
+    {
       "key": "xiqudd",
       "name": "戏曲多多|戏曲",
       "type": 3,
