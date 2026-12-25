@@ -713,6 +713,12 @@
       "api": "csp_HBAppGetCAT"
     },
     {
+      "key": "kanjume",
+      "name": "看么|软件",
+      "type": 3,
+      "api": "csp_HBKanJuMeCAT"
+    },
+    {
       "key": "xiqudd",
       "name": "戏曲多多|戏曲",
       "type": 3,
@@ -1370,6 +1376,18 @@
       "name": "呦呦DJ|歌曲",
       "type": 3,
       "api": "csp_HBDjuuCAT"
+    },
+    {
+      "key": "yiting",
+      "name": "易听|音乐",
+      "type": 3,
+      "api": "csp_HBYiTingCAT"
+    },
+    {
+      "key": "kuting",
+      "name": "酷听|音乐",
+      "type": 3,
+      "api": "csp_HBKuTingCAT"
     },
     {
       "key": "push_agent",
