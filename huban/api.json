@@ -719,6 +719,12 @@
       "api": "csp_HBKanJuMeCAT"
     },
     {
+      "key": "muqi",
+      "name": "幕启|软件",
+      "type": 3,
+      "api": "csp_HBMuQiCAT"
+    },
+    {
       "key": "xiqudd",
       "name": "戏曲多多|戏曲",
       "type": 3,
@@ -1059,6 +1065,12 @@
       "api": "csp_HBXingChenCAT"
     },
     {
+      "key": "yingchao",
+      "name": "影巢|网站",
+      "type": 3,
+      "api": "csp_HBYingChaoCAT"
+    },
+    {
       "key": "xifan",
       "name": "稀饭|动漫",
       "type": 3,
@@ -1298,6 +1310,16 @@
       "type": 3,
       "api": "csp_HBManJuCAT",
       "ext": "DTUUHTg4UEg="
+    },
+    {
+      "key": "juxiaoman",
+      "name": "小满|短剧",
+      "type": 3,
+      "api": "csp_HBJuXiaoManCAT",
+      "style": {
+        "type": "rect",
+        "ratio": 0.667
+      }
     },
     {
       "key": "xifanju",
