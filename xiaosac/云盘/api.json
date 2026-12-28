@@ -371,19 +371,25 @@
             "timeout": 60
         },
         {
-            "key": "搬运",
-            "name": "搬运 • 4K",
-            "type": 3,
-            "api": "csp_BanYunDao",
-            "searchable": 1,
-            "quickSearch": 1,
-            "timeout": 60
-        },
-        {
             "key": "港湾",
             "name": "港湾 • 4K",
             "type": 3,
             "api": "csp_DianYingG",
+            "searchable": 1,
+            "quickSearch": 1,
+            "ext": {
+                "site":[
+                    "https://www.dyg123.net",
+                    "https://www.dyg123.cc"
+                ]
+            },
+            "timeout": 60
+        },
+        {
+            "key": "搬运",
+            "name": "搬运 • 4K",
+            "type": 3,
+            "api": "csp_BanYunDao",
             "searchable": 1,
             "quickSearch": 1,
             "timeout": 60

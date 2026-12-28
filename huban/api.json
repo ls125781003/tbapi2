@@ -1071,6 +1071,19 @@
       "api": "csp_HBYingChaoCAT"
     },
     {
+      "key": "kankanji",
+      "name": "看看|网站",
+      "type": 3,
+      "api": "csp_HBKankanJiCAT"
+    },
+    {
+      "key": "fantuan",
+      "name": "饭团|网站",
+      "type": 3,
+      "api": "csp_HBFantuanCAT",
+      "ext": "{\"psid\":\"e48bba1577cca67549762b27bd1f6528\"}"
+    },
+    {
       "key": "xifan",
       "name": "稀饭|动漫",
       "type": 3,
@@ -1320,6 +1333,12 @@
         "type": "rect",
         "ratio": 0.667
       }
+    },
+    {
+      "key": "banxia",
+      "name": "半夏|短剧",
+      "type": 3,
+      "api": "csp_HBBanXiaCAT"
     },
     {
       "key": "xifanju",

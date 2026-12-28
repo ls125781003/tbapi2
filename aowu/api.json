@@ -376,10 +376,10 @@
       "changeable": 1
     },
     {
-      "name": "🐱┃新帆┃动漫",
-      "key": "DMxifan",
+      "name": "🐱┃次元┃动漫",
+      "key": "DMcyc",
       "type": 3,
-      "api": "csp_DMxifanAmns",
+      "api": "csp_DMcycAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
